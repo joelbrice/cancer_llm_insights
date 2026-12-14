@@ -16,11 +16,11 @@
     "lint": "tsc --noEmit"
   },
   "devDependencies": {
-    "typescript": "~5.9.3",
-    "vitest": "^4.1.11"
+    "typescript": "~7.0.2",
+    "vitest": "^5.1.2"
   },
   "dependencies": {
-    "@noble/ciphers": "2.4.0",
-    "@noble/hashes": "2.4.0"
+    "@noble/ciphers": "2.5.0",
+    "@noble/hashes": "2.5.0"
   }
 }
